@@ -1,51 +1,314 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T08:53:29.367Z",
+  "generated_at": "2026-12-22T08:53:03.259Z",
   "sources": [
     {
       "id": "aecom",
       "name": "AECOM",
       "status": "ok",
-      "count": 151,
-      "checked_at": "2026-12-21T08:53:29.367Z"
+      "count": 156,
+      "checked_at": "2026-12-22T08:53:03.259Z"
     },
     {
       "id": "egis",
       "name": "Egis Group",
       "status": "ok",
       "count": 34,
-      "checked_at": "2026-12-21T08:53:29.367Z"
+      "checked_at": "2026-12-22T08:53:03.259Z"
     },
     {
       "id": "wight",
       "name": "Wight & Company",
       "status": "ok",
       "count": 6,
-      "checked_at": "2026-12-21T08:53:29.367Z"
+      "checked_at": "2026-12-22T08:53:03.259Z"
     },
     {
       "id": "tkda",
       "name": "TKDA",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-21T08:53:29.367Z"
+      "checked_at": "2026-12-22T08:53:03.259Z"
     },
     {
       "id": "hutker",
       "name": "Hutker Architects",
       "status": "ok",
       "count": 5,
-      "checked_at": "2026-12-21T08:53:29.367Z"
+      "checked_at": "2026-12-22T08:53:03.259Z"
     },
     {
       "id": "hush",
       "name": "HUSH",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-21T08:53:29.367Z"
+      "checked_at": "2026-12-22T08:53:03.259Z"
     }
   ],
   "jobs": [
+    {
+      "id": "crawl-aecom-8086f2fc1bf58785",
+      "title": "BIM Specialist I",
+      "firm_name": "AECOM",
+      "location": "Gurgaon, , India",
+      "country": "India",
+      "type": "Full-time",
+      "description": null,
+      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168459079-bim-specialist-i",
+      "prize_or_salary": null,
+      "posted_at": "2026-12-22T06:53:16.512Z",
+      "created_at": "2026-12-22T08:53:03.259Z",
+      "source": "aecom",
+      "source_name": "AECOM",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
+      "availability": "listed-on-source",
+      "verified": false,
+      "match_tags": [
+        "BIM",
+        "Hybrid"
+      ]
+    },
+    {
+      "id": "crawl-aecom-d618c827e46ac144",
+      "title": "Senior Modeler - BIM (Rail)",
+      "firm_name": "AECOM",
+      "location": "Bengaluru, KA, India",
+      "country": "India",
+      "type": "Full-time",
+      "description": null,
+      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168452529-senior-modeler-bim-rail",
+      "prize_or_salary": null,
+      "posted_at": "2026-12-22T05:01:16.123Z",
+      "created_at": "2026-12-22T08:53:03.259Z",
+      "source": "aecom",
+      "source_name": "AECOM",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
+      "availability": "listed-on-source",
+      "verified": false,
+      "match_tags": [
+        "BIM",
+        "Hybrid"
+      ]
+    },
+    {
+      "id": "crawl-aecom-b086d7072cee58b4",
+      "title": "BIM Modeler - Water",
+      "firm_name": "AECOM",
+      "location": "Bengaluru, KA, India",
+      "country": "India",
+      "type": "Full-time",
+      "description": null,
+      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168451800-bim-modeler-water",
+      "prize_or_salary": null,
+      "posted_at": "2026-12-22T04:54:06.834Z",
+      "created_at": "2026-12-22T08:53:03.259Z",
+      "source": "aecom",
+      "source_name": "AECOM",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
+      "availability": "listed-on-source",
+      "verified": false,
+      "match_tags": [
+        "BIM",
+        "Hybrid"
+      ]
+    },
+    {
+      "id": "crawl-aecom-e16e43e519550ad0",
+      "title": "BIM Coordinator",
+      "firm_name": "AECOM",
+      "location": "Leeds, , United Kingdom",
+      "country": "UK",
+      "type": "Full-time",
+      "description": null,
+      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168228985-bim-coordinator",
+      "prize_or_salary": null,
+      "posted_at": "2026-12-21T13:17:08.487Z",
+      "created_at": "2026-12-22T08:53:03.259Z",
+      "source": "aecom",
+      "source_name": "AECOM",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
+      "availability": "listed-on-source",
+      "verified": false,
+      "match_tags": [
+        "BIM",
+        "Hybrid"
+      ]
+    },
+    {
+      "id": "crawl-aecom-b50b9a994096cc4f",
+      "title": "BIM Coordinator",
+      "firm_name": "AECOM",
+      "location": "Edinburgh, , United Kingdom",
+      "country": "UK",
+      "type": "Full-time",
+      "description": null,
+      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168227514-bim-coordinator",
+      "prize_or_salary": null,
+      "posted_at": "2026-12-21T13:16:34.516Z",
+      "created_at": "2026-12-22T08:53:03.259Z",
+      "source": "aecom",
+      "source_name": "AECOM",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
+      "availability": "listed-on-source",
+      "verified": false,
+      "match_tags": [
+        "BIM",
+        "Hybrid"
+      ]
+    },
+    {
+      "id": "crawl-aecom-02884decd7018483",
+      "title": "BIM Coordinator",
+      "firm_name": "AECOM",
+      "location": "London, , United Kingdom",
+      "country": "UK",
+      "type": "Full-time",
+      "description": null,
+      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168228659-bim-coordinator",
+      "prize_or_salary": null,
+      "posted_at": "2026-12-21T13:15:52.405Z",
+      "created_at": "2026-12-22T08:53:03.259Z",
+      "source": "aecom",
+      "source_name": "AECOM",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
+      "availability": "listed-on-source",
+      "verified": false,
+      "match_tags": [
+        "BIM",
+        "Hybrid"
+      ]
+    },
+    {
+      "id": "crawl-aecom-e6445ae611257328",
+      "title": "BIM Coordinator",
+      "firm_name": "AECOM",
+      "location": "Manchester, LEVEL 4, United Kingdom",
+      "country": "UK",
+      "type": "Full-time",
+      "description": null,
+      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168226220-bim-coordinator",
+      "prize_or_salary": null,
+      "posted_at": "2026-12-21T13:09:00.553Z",
+      "created_at": "2026-12-22T08:53:03.259Z",
+      "source": "aecom",
+      "source_name": "AECOM",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
+      "availability": "listed-on-source",
+      "verified": false,
+      "match_tags": [
+        "BIM",
+        "Hybrid"
+      ]
+    },
+    {
+      "id": "crawl-aecom-630c3d1c98eb996b",
+      "title": "Landscape Architecture",
+      "firm_name": "AECOM",
+      "location": "Dubai, UAE, United Arab Emirates",
+      "country": "UAE",
+      "type": "Full-time",
+      "description": null,
+      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168208049-landscape-architecture",
+      "prize_or_salary": null,
+      "posted_at": "2026-12-21T11:00:38.499Z",
+      "created_at": "2026-12-22T08:53:03.259Z",
+      "source": "aecom",
+      "source_name": "AECOM",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
+      "availability": "listed-on-source",
+      "verified": false,
+      "match_tags": [
+        "Landscape",
+        "Hybrid"
+      ]
+    },
+    {
+      "id": "crawl-aecom-b3cbfd6f787925ba",
+      "title": "Landscape Architect",
+      "firm_name": "AECOM",
+      "location": "Dubai, UAE, United Arab Emirates",
+      "country": "UAE",
+      "type": "Full-time",
+      "description": null,
+      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168205580-landscape-architect",
+      "prize_or_salary": null,
+      "posted_at": "2026-12-21T10:51:54.495Z",
+      "created_at": "2026-12-22T08:53:03.259Z",
+      "source": "aecom",
+      "source_name": "AECOM",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
+      "availability": "listed-on-source",
+      "verified": false,
+      "match_tags": [
+        "Landscape",
+        "Hybrid"
+      ]
+    },
+    {
+      "id": "crawl-aecom-9f07d6a3ce4f024f",
+      "title": "Landscape Architecture",
+      "firm_name": "AECOM",
+      "location": "Dubai, UAE, United Arab Emirates",
+      "country": "UAE",
+      "type": "Full-time",
+      "description": null,
+      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168204930-landscape-architecture",
+      "prize_or_salary": null,
+      "posted_at": "2026-12-21T10:46:52.116Z",
+      "created_at": "2026-12-22T08:53:03.259Z",
+      "source": "aecom",
+      "source_name": "AECOM",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
+      "availability": "listed-on-source",
+      "verified": false,
+      "match_tags": [
+        "Landscape",
+        "Hybrid"
+      ]
+    },
+    {
+      "id": "crawl-aecom-6005be2334123c28",
+      "title": "Associate Director - BIM Management",
+      "firm_name": "AECOM",
+      "location": "Gurugram, HARYANA, India",
+      "country": "India",
+      "type": "Full-time",
+      "description": null,
+      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168202599-associate-director-bim-management",
+      "prize_or_salary": null,
+      "posted_at": "2026-12-21T10:33:40.805Z",
+      "created_at": "2026-12-22T08:53:03.259Z",
+      "source": "aecom",
+      "source_name": "AECOM",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
+      "availability": "listed-on-source",
+      "verified": false,
+      "match_tags": [
+        "BIM",
+        "Hybrid"
+      ]
+    },
+    {
+      "id": "crawl-aecom-61081fab8e04c9f8",
+      "title": "Landscape Inspector",
+      "firm_name": "AECOM",
+      "location": "Dubai, UAE, United Arab Emirates",
+      "country": "UAE",
+      "type": "Contract",
+      "description": null,
+      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000168192899-landscape-inspector",
+      "prize_or_salary": null,
+      "posted_at": "2026-12-21T09:40:49.692Z",
+      "created_at": "2026-12-22T08:53:03.259Z",
+      "source": "aecom",
+      "source_name": "AECOM",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
+      "availability": "listed-on-source",
+      "verified": false,
+      "match_tags": [
+        "Landscape"
+      ]
+    },
     {
       "id": "crawl-egis-ddf82afd441b494f",
       "title": "Lead BIM / Bentley & Revit Designer",
@@ -60,7 +323,7 @@
       "created_at": "2026-12-21T08:53:29.367Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -81,7 +344,7 @@
       "created_at": "2026-12-19T07:54:05.935Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -103,7 +366,7 @@
       "created_at": "2026-12-19T07:54:05.935Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -125,7 +388,7 @@
       "created_at": "2026-12-19T07:54:05.935Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -147,7 +410,7 @@
       "created_at": "2026-12-19T07:54:05.935Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -169,7 +432,7 @@
       "created_at": "2026-12-19T07:54:05.935Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -191,7 +454,7 @@
       "created_at": "2026-12-19T07:54:05.935Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -213,7 +476,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -235,7 +498,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -257,7 +520,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -279,7 +542,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -301,7 +564,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -323,7 +586,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -345,7 +608,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -367,7 +630,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -389,7 +652,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -411,7 +674,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -433,7 +696,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -455,7 +718,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -477,7 +740,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -499,7 +762,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -521,7 +784,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -543,7 +806,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -565,7 +828,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -587,7 +850,7 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -609,33 +872,11 @@
       "created_at": "2026-12-18T08:14:09.812Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
         "Landscape",
-        "Hybrid"
-      ]
-    },
-    {
-      "id": "crawl-aecom-5e0186f72e066368",
-      "title": "Senior Modeler - CAD/BIM - Rail",
-      "firm_name": "AECOM",
-      "location": "Gurugram, HARYANA, India",
-      "country": "India",
-      "type": "Full-time",
-      "description": null,
-      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000167615979-senior-modeler-cad-bim-rail",
-      "prize_or_salary": null,
-      "posted_at": "2026-12-17T08:43:38.190Z",
-      "created_at": "2026-12-18T08:14:09.812Z",
-      "source": "aecom",
-      "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
-      "availability": "listed-on-source",
-      "verified": false,
-      "match_tags": [
-        "BIM",
         "Hybrid"
       ]
     },
@@ -653,7 +894,7 @@
       "created_at": "2026-12-17T08:26:30.299Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -675,7 +916,7 @@
       "created_at": "2026-12-17T08:26:30.299Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -697,7 +938,7 @@
       "created_at": "2026-12-17T08:26:30.299Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -719,7 +960,7 @@
       "created_at": "2026-12-16T13:28:01.513Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -740,7 +981,7 @@
       "created_at": "2026-12-16T13:28:01.513Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -762,7 +1003,7 @@
       "created_at": "2026-12-15T21:40:24.158Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -784,7 +1025,7 @@
       "created_at": "2026-12-15T21:40:24.158Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -806,7 +1047,7 @@
       "created_at": "2026-12-15T21:40:24.158Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -827,7 +1068,7 @@
       "created_at": "2026-12-15T21:40:24.158Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -848,7 +1089,7 @@
       "created_at": "2026-12-15T21:40:24.158Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -870,33 +1111,11 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
         "Landscape",
-        "Hybrid"
-      ]
-    },
-    {
-      "id": "crawl-aecom-8fc947f66827d5bc",
-      "title": "Principal Architect-Sustainability",
-      "firm_name": "AECOM",
-      "location": "Bengaluru, KA, India",
-      "country": "India",
-      "type": "Full-time",
-      "description": null,
-      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000166883850-principal-architect-sustainability",
-      "prize_or_salary": null,
-      "posted_at": "2026-12-14T07:35:20.373Z",
-      "created_at": "2026-12-14T17:24:45.125Z",
-      "source": "aecom",
-      "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
-      "availability": "listed-on-source",
-      "verified": false,
-      "match_tags": [
-        "Architecture",
         "Hybrid"
       ]
     },
@@ -914,7 +1133,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -936,7 +1155,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -958,7 +1177,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -980,7 +1199,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1002,7 +1221,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1024,7 +1243,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1046,7 +1265,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1068,7 +1287,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1090,7 +1309,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1112,7 +1331,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1134,7 +1353,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1156,7 +1375,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1178,7 +1397,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1200,7 +1419,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1222,7 +1441,7 @@
       "created_at": "2026-12-14T17:24:45.125Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1244,7 +1463,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1266,7 +1485,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1287,7 +1506,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1308,7 +1527,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1329,7 +1548,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1350,7 +1569,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1372,7 +1591,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1394,7 +1613,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1416,7 +1635,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1438,7 +1657,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1460,7 +1679,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1482,7 +1701,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1504,7 +1723,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1526,7 +1745,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1548,7 +1767,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1570,7 +1789,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1592,7 +1811,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1614,7 +1833,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1636,7 +1855,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1658,7 +1877,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1679,7 +1898,7 @@
       "created_at": "2026-12-11T18:10:30.478Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1701,7 +1920,7 @@
       "created_at": "2026-12-10T16:51:36.998Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1722,7 +1941,7 @@
       "created_at": "2026-12-10T16:51:36.998Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1744,7 +1963,7 @@
       "created_at": "2026-12-10T16:51:36.998Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1766,7 +1985,7 @@
       "created_at": "2026-12-10T16:51:36.998Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1787,7 +2006,7 @@
       "created_at": "2026-12-10T16:51:36.998Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1810,7 +2029,7 @@
       "created_at": "2026-12-10T16:51:36.998Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1832,7 +2051,7 @@
       "created_at": "2026-12-10T16:51:36.998Z",
       "source": "wight",
       "source_name": "Wight & Company",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1853,7 +2072,7 @@
       "created_at": "2026-12-10T16:51:36.998Z",
       "source": "wight",
       "source_name": "Wight & Company",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1874,7 +2093,7 @@
       "created_at": "2026-12-09T14:51:28.830Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1896,7 +2115,7 @@
       "created_at": "2026-12-09T14:51:28.830Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1918,7 +2137,7 @@
       "created_at": "2026-12-09T14:51:28.830Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1940,7 +2159,7 @@
       "created_at": "2026-12-09T14:51:28.830Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1961,7 +2180,7 @@
       "created_at": "2026-12-09T14:51:28.830Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -1983,7 +2202,7 @@
       "created_at": "2026-12-09T14:51:28.830Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2004,7 +2223,7 @@
       "created_at": "2026-12-09T14:51:28.830Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2026,7 +2245,7 @@
       "created_at": "2026-12-09T14:51:28.830Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2048,7 +2267,7 @@
       "created_at": "2026-12-09T14:51:28.830Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2070,7 +2289,7 @@
       "created_at": "2026-12-08T13:13:12.160Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2091,7 +2310,7 @@
       "created_at": "2026-12-08T13:13:12.160Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2113,7 +2332,7 @@
       "created_at": "2026-12-08T13:13:12.160Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2135,7 +2354,7 @@
       "created_at": "2026-12-08T13:13:12.160Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2157,7 +2376,7 @@
       "created_at": "2026-12-08T13:13:12.160Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2179,7 +2398,7 @@
       "created_at": "2026-12-08T13:13:12.160Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2201,7 +2420,7 @@
       "created_at": "2026-12-07T11:32:55.658Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2223,7 +2442,7 @@
       "created_at": "2026-12-07T11:32:55.658Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2245,7 +2464,7 @@
       "created_at": "2026-12-05T10:41:22.349Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2267,7 +2486,7 @@
       "created_at": "2026-12-05T10:41:22.349Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2289,7 +2508,7 @@
       "created_at": "2026-12-05T10:41:22.349Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2311,7 +2530,7 @@
       "created_at": "2026-12-05T10:41:22.349Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2333,7 +2552,7 @@
       "created_at": "2026-12-05T10:41:22.349Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2355,7 +2574,7 @@
       "created_at": "2026-12-05T10:41:22.349Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2377,7 +2596,7 @@
       "created_at": "2026-12-05T10:41:22.349Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2398,7 +2617,7 @@
       "created_at": "2026-12-05T10:41:22.349Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2421,7 +2640,7 @@
       "created_at": "2026-12-05T10:41:22.349Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2443,7 +2662,7 @@
       "created_at": "2026-12-04T03:11:03.487Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2465,7 +2684,7 @@
       "created_at": "2026-12-04T03:11:03.487Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2487,7 +2706,7 @@
       "created_at": "2026-12-04T03:11:03.487Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2509,7 +2728,7 @@
       "created_at": "2026-12-04T03:11:03.487Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2531,7 +2750,7 @@
       "created_at": "2026-12-04T03:11:03.487Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2552,7 +2771,7 @@
       "created_at": "2026-12-04T03:11:03.487Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2574,33 +2793,11 @@
       "created_at": "2026-12-04T03:11:03.487Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
         "BIM"
-      ]
-    },
-    {
-      "id": "crawl-aecom-4ed4cb3a7a4119b2",
-      "title": "Associate Director - BIM Management",
-      "firm_name": "AECOM",
-      "location": "Gurugram, HARYANA, India",
-      "country": "India",
-      "type": "Full-time",
-      "description": null,
-      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000164950095-associate-director-bim-management",
-      "prize_or_salary": null,
-      "posted_at": "2026-12-03T04:31:26.265Z",
-      "created_at": "2026-12-04T03:11:03.487Z",
-      "source": "aecom",
-      "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
-      "availability": "listed-on-source",
-      "verified": false,
-      "match_tags": [
-        "BIM",
-        "Hybrid"
       ]
     },
     {
@@ -2617,7 +2814,7 @@
       "created_at": "2026-12-03T00:28:41.587Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2639,7 +2836,7 @@
       "created_at": "2026-12-03T00:28:41.587Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2661,7 +2858,7 @@
       "created_at": "2026-12-03T00:28:41.587Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2683,7 +2880,7 @@
       "created_at": "2026-12-03T00:28:41.587Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2705,7 +2902,7 @@
       "created_at": "2026-12-03T00:28:41.587Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2727,7 +2924,7 @@
       "created_at": "2026-12-03T00:28:41.587Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2749,7 +2946,7 @@
       "created_at": "2026-12-03T00:28:41.587Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2771,7 +2968,7 @@
       "created_at": "2026-12-03T00:28:41.587Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2792,7 +2989,7 @@
       "created_at": "2026-12-03T00:28:41.587Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2813,7 +3010,7 @@
       "created_at": "2026-12-01T19:15:37.390Z",
       "source": "hutker",
       "source_name": "Hutker Architects",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2835,7 +3032,7 @@
       "created_at": "2026-12-01T19:15:37.390Z",
       "source": "hutker",
       "source_name": "Hutker Architects",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2857,7 +3054,7 @@
       "created_at": "2026-12-01T19:15:37.390Z",
       "source": "hutker",
       "source_name": "Hutker Architects",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2879,7 +3076,7 @@
       "created_at": "2026-12-01T19:15:37.390Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2900,7 +3097,7 @@
       "created_at": "2026-12-01T19:15:37.390Z",
       "source": "hutker",
       "source_name": "Hutker Architects",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2922,7 +3119,7 @@
       "created_at": "2026-12-01T19:15:37.390Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2943,7 +3140,7 @@
       "created_at": "2026-12-01T19:15:37.390Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2965,7 +3162,7 @@
       "created_at": "2026-11-27T10:51:04.324Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -2986,7 +3183,7 @@
       "created_at": "2026-11-27T10:51:04.324Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3007,7 +3204,7 @@
       "created_at": "2026-11-26T10:53:09.602Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3028,7 +3225,7 @@
       "created_at": "2026-11-26T10:53:09.602Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3050,7 +3247,7 @@
       "created_at": "2026-11-26T10:53:09.602Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3072,7 +3269,7 @@
       "created_at": "2026-11-26T10:53:09.602Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3094,7 +3291,7 @@
       "created_at": "2026-11-26T10:53:09.602Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3116,7 +3313,7 @@
       "created_at": "2026-11-26T10:53:09.602Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3138,7 +3335,7 @@
       "created_at": "2026-11-26T10:53:09.602Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3160,7 +3357,7 @@
       "created_at": "2026-11-26T10:53:09.602Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3181,7 +3378,7 @@
       "created_at": "2026-11-26T10:53:09.602Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3202,7 +3399,7 @@
       "created_at": "2026-11-25T11:17:35.071Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3224,7 +3421,7 @@
       "created_at": "2026-11-24T12:29:08.599Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3246,7 +3443,7 @@
       "created_at": "2026-11-24T12:29:08.599Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3268,7 +3465,7 @@
       "created_at": "2026-11-21T09:50:02.292Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3290,7 +3487,7 @@
       "created_at": "2026-11-20T10:01:10.036Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3312,7 +3509,7 @@
       "created_at": "2026-11-20T10:01:10.036Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3334,7 +3531,7 @@
       "created_at": "2026-11-20T10:01:10.036Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3356,73 +3553,7 @@
       "created_at": "2026-11-20T10:01:10.036Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
-      "availability": "listed-on-source",
-      "verified": false,
-      "match_tags": [
-        "BIM",
-        "Hybrid"
-      ]
-    },
-    {
-      "id": "crawl-aecom-37e70ccd4e327e9e",
-      "title": "Principal Designer - BIM (Bridges)",
-      "firm_name": "AECOM",
-      "location": "Gurugram, HARYANA, India",
-      "country": "India",
-      "type": "Full-time",
-      "description": null,
-      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000162655629-principal-designer-bim-bridges",
-      "prize_or_salary": null,
-      "posted_at": "2026-11-20T04:29:53.760Z",
-      "created_at": "2026-11-20T10:01:10.036Z",
-      "source": "aecom",
-      "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
-      "availability": "listed-on-source",
-      "verified": false,
-      "match_tags": [
-        "BIM",
-        "Hybrid"
-      ]
-    },
-    {
-      "id": "crawl-aecom-2b4be0b8b7ee5f1f",
-      "title": "Senior Designer - BIM (Substation)",
-      "firm_name": "AECOM",
-      "location": "Bengaluru, KA, India",
-      "country": "India",
-      "type": "Full-time",
-      "description": null,
-      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000162655579-senior-designer-bim-substation",
-      "prize_or_salary": null,
-      "posted_at": "2026-11-20T04:29:29.808Z",
-      "created_at": "2026-11-20T10:01:10.036Z",
-      "source": "aecom",
-      "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
-      "availability": "listed-on-source",
-      "verified": false,
-      "match_tags": [
-        "BIM",
-        "Hybrid"
-      ]
-    },
-    {
-      "id": "crawl-aecom-b18abbf80b603a68",
-      "title": "Senior Designer- BIM (Electrical)",
-      "firm_name": "AECOM",
-      "location": "Gurugram, HARYANA, India",
-      "country": "India",
-      "type": "Full-time",
-      "description": null,
-      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000162655309-senior-designer-bim-electrical",
-      "prize_or_salary": null,
-      "posted_at": "2026-11-20T04:28:06.597Z",
-      "created_at": "2026-11-20T10:01:10.036Z",
-      "source": "aecom",
-      "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3444,7 +3575,7 @@
       "created_at": "2026-11-20T10:01:10.036Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3466,7 +3597,7 @@
       "created_at": "2026-11-19T10:20:06.207Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3488,7 +3619,7 @@
       "created_at": "2026-11-18T10:09:51.135Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3510,7 +3641,7 @@
       "created_at": "2026-11-18T10:09:51.135Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3532,7 +3663,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3554,7 +3685,7 @@
       "created_at": "2026-11-13T09:31:10.122Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3576,7 +3707,7 @@
       "created_at": "2026-11-13T09:31:10.122Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3598,7 +3729,7 @@
       "created_at": "2026-11-12T09:50:19.442Z",
       "source": "wight",
       "source_name": "Wight & Company",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3619,7 +3750,7 @@
       "created_at": "2026-11-12T09:50:19.442Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3641,7 +3772,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3662,7 +3793,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3683,7 +3814,7 @@
       "created_at": "2026-11-11T09:25:25.731Z",
       "source": "hutker",
       "source_name": "Hutker Architects",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3704,7 +3835,7 @@
       "created_at": "2026-11-10T09:49:35.638Z",
       "source": "wight",
       "source_name": "Wight & Company",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3725,7 +3856,7 @@
       "created_at": "2026-11-10T09:49:35.638Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3747,7 +3878,7 @@
       "created_at": "2026-11-10T09:49:35.638Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3769,7 +3900,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3791,7 +3922,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3812,7 +3943,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3833,7 +3964,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3854,7 +3985,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3875,33 +4006,11 @@
       "created_at": "2026-11-05T09:29:14.163Z",
       "source": "wight",
       "source_name": "Wight & Company",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
         "Interior Design"
-      ]
-    },
-    {
-      "id": "crawl-aecom-8c914db2240fdfbf",
-      "title": "Associate Director-Interior Design (Architecture)",
-      "firm_name": "AECOM",
-      "location": "Gurugram, HARYANA, India",
-      "country": "India",
-      "type": "Full-time",
-      "description": null,
-      "apply_url": "https://jobs.smartrecruiters.com/AECOM2/744000159344874-associate-director-interior-design-architecture",
-      "prize_or_salary": null,
-      "posted_at": "2026-11-03T10:13:44.030Z",
-      "created_at": "2026-11-04T09:11:15.214Z",
-      "source": "aecom",
-      "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
-      "availability": "listed-on-source",
-      "verified": false,
-      "match_tags": [
-        "Interior Design",
-        "Hybrid"
       ]
     },
     {
@@ -3918,7 +4027,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3939,7 +4048,7 @@
       "created_at": "2026-10-30T08:39:22.374Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3961,7 +4070,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -3983,7 +4092,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4005,7 +4114,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4026,7 +4135,7 @@
       "created_at": "2026-10-23T07:32:08.412Z",
       "source": "wight",
       "source_name": "Wight & Company",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4047,7 +4156,7 @@
       "created_at": "2026-10-22T08:02:11.343Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4068,7 +4177,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4089,7 +4198,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4110,7 +4219,7 @@
       "created_at": "2026-10-22T08:02:11.343Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4131,7 +4240,7 @@
       "created_at": "2026-10-22T08:02:11.343Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4153,7 +4262,7 @@
       "created_at": "2026-10-22T08:02:11.343Z",
       "source": "tkda",
       "source_name": "TKDA",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4175,7 +4284,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4196,7 +4305,7 @@
       "created_at": "2026-10-22T08:02:11.343Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4217,7 +4326,7 @@
       "created_at": "2026-10-22T08:02:11.343Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4239,7 +4348,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4260,7 +4369,7 @@
       "created_at": "2026-10-22T08:02:11.343Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4282,7 +4391,7 @@
       "created_at": "2026-11-14T08:57:57.163Z",
       "source": "egis",
       "source_name": "Egis Group",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4303,7 +4412,7 @@
       "created_at": "2026-10-22T08:02:11.343Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
@@ -4325,7 +4434,7 @@
       "created_at": "2026-10-22T08:02:11.343Z",
       "source": "aecom",
       "source_name": "AECOM",
-      "source_checked_at": "2026-12-21T08:53:29.367Z",
+      "source_checked_at": "2026-12-22T08:53:03.259Z",
       "availability": "listed-on-source",
       "verified": false,
       "match_tags": [
